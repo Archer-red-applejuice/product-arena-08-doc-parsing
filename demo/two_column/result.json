@@ -1,0 +1,245 @@
+{
+ "case_id": "doc-parse-demo-001",
+ "status": "ok",
+ "summary": "双栏论文共 2 页，1 个表格、1 个公式、2 个图题、1 条脚注；检测到双栏（x0=72/330），阅读顺序栏优先修正；全部 block 可定位。",
+ "fulltext": "见 fulltext.md",
+ "sections": [
+  {
+   "title": "Abstract",
+   "depth": 1,
+   "page": 1,
+   "block_id": "p1-b01",
+   "paragraphs": [
+    {
+     "text": "We propose a two-column parser that recovers reading order.",
+     "page": 1,
+     "block_id": "p1-b02",
+     "x0": 72.0,
+     "y0": 130.0,
+     "x1": 300.0,
+     "y1": 150.0
+    }
+   ],
+   "tables": [],
+   "formulas": [],
+   "captions": [],
+   "footnotes": []
+  },
+  {
+   "title": "1 Introduction",
+   "depth": 1,
+   "page": 1,
+   "block_id": "p1-b03",
+   "paragraphs": [
+    {
+     "text": "Document layout analysis is a long-standing task.",
+     "page": 1,
+     "block_id": "p1-b04",
+     "x0": 72.0,
+     "y0": 180.0,
+     "x1": 200.0,
+     "y1": 210.0
+    },
+    {
+     "text": "Column detection is the first step of the pipeline.",
+     "page": 1,
+     "block_id": "p1-b05",
+     "x0": 330.0,
+     "y0": 180.0,
+     "x1": 458.0,
+     "y1": 210.0
+    }
+   ],
+   "tables": [
+    {
+     "caption": "Table 1: Detection accuracy.",
+     "page": 2,
+     "block_id": "p2-b10",
+     "header": [
+      "Method",
+      "Precision",
+      "Recall"
+     ],
+     "rows": [
+      [
+       "Baseline",
+       "0.80",
+       "0.75"
+      ],
+      [
+       "Ours",
+       "0.93",
+       "0.91"
+      ]
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "latex_or_text": "F_1 = \\frac{2PR}{P+R}",
+     "page": 2,
+     "block_id": "p2-b11",
+     "number": "(1)"
+    }
+   ],
+   "captions": [
+    {
+     "text": "Figure 1: Two-column layout with column-first order.",
+     "page": 1,
+     "block_id": "p1-b06",
+     "refers_to": "Figure 1"
+    },
+    {
+     "text": "Table 1: Detection accuracy.",
+     "page": 2,
+     "block_id": "p2-b09",
+     "refers_to": "Table 1"
+    }
+   ],
+   "footnotes": [
+    {
+     "text": "Code available at the project repository.",
+     "page": 1,
+     "block_id": "p1-b07",
+     "marker": "1"
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "caption": "Table 1: Detection accuracy.",
+   "page": 2,
+   "block_id": "p2-b10",
+   "header": [
+    "Method",
+    "Precision",
+    "Recall"
+   ],
+   "rows": [
+    [
+     "Baseline",
+     "0.80",
+     "0.75"
+    ],
+    [
+     "Ours",
+     "0.93",
+     "0.91"
+    ]
+   ],
+   "table": {
+    "grid": [
+     [
+      "Method",
+      "Precision",
+      "Recall",
+      "F1"
+     ],
+     [
+      "GCN",
+      "0.81",
+      "0.79",
+      "0.80"
+     ],
+     [
+      "GAT",
+      "0.85",
+      "0.83",
+      "0.84"
+     ],
+     [
+      "GraphSAGE",
+      "0.80",
+      "0.77",
+      "0.78"
+     ]
+    ],
+    "n_rows": 4,
+    "n_cols": 4
+   }
+  }
+ ],
+ "figures": [
+  {
+   "caption": "Figure 1: Two-column layout with column-first order.",
+   "page": 1,
+   "block_id": "p1-b06",
+   "refers_to": "Figure 1"
+  }
+ ],
+ "references": [
+  {
+   "text": "[1] Smith, J. Document analysis. J. Doc. 2020.",
+   "page": 2,
+   "block_id": "p2-b12"
+  }
+ ],
+ "reading_order": [
+  "p1-b01",
+  "p1-b02",
+  "p1-b03",
+  "p1-b04",
+  "p1-b05",
+  "p1-b06",
+  "p1-b07",
+  "p2-b08",
+  "p2-b09",
+  "p2-b10",
+  "p2-b11",
+  "p2-b12"
+ ],
+ "columns_detected": [
+  72.0,
+  330.0
+ ],
+ "header_footer_blocks": [
+  "p1-b00",
+  "p2-b00"
+ ],
+ "unreadable_blocks": [],
+ "uncertainty": [],
+ "sources": [
+  "demo_paper.pdf"
+ ],
+ "change_records": [],
+ "verification": {
+  "pages_total": 2,
+  "blocks_total": 13,
+  "blocks_located": 13,
+  "tables_total": 1,
+  "formulas_total": 1,
+  "unreadable_total": 0,
+  "contract_total": 5,
+  "contract_covered": 5,
+  "table_rows_total": 4,
+  "table_cells_total": 16
+ },
+ "contract_check": [
+  {
+   "field": "fulltext",
+   "covered": true,
+   "note": "fulltext.md"
+  },
+  {
+   "field": "sections",
+   "covered": true,
+   "note": "sections 数组"
+  },
+  {
+   "field": "tables",
+   "covered": true,
+   "note": "tables 数组"
+  },
+  {
+   "field": "figures",
+   "covered": true,
+   "note": "figures 数组"
+  },
+  {
+   "field": "references",
+   "covered": true,
+   "note": "references 数组"
+  }
+ ]
+}

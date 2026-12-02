@@ -1,0 +1,23 @@
+{
+  "_comment": "示意输入 pdf_blocks.json —— 双栏论文第 1 页。非正式案例，仅说明接口。",
+  "pages": [
+    {
+      "page": 1,
+      "width": 612,
+      "height": 792,
+      "blocks": [
+        {"text": "Deep Learning for Graphs", "x0": 72, "y0": 40, "x1": 540, "y1": 66, "font": 20},
+        {"text": "Alice, Bob", "x0": 72, "y0": 70, "x1": 300, "y1": 86, "font": 11},
+        {"text": "Abstract", "x0": 72, "y0": 100, "x1": 160, "y1": 116, "font": 12},
+        {"text": "We study graph neural networks on citation data.", "x0": 72, "y0": 120, "x1": 540, "y1": 150, "font": 10},
+        {"text": "1 Introduction", "x0": 72, "y0": 160, "x1": 220, "y1": 178, "font": 12},
+        {"text": "Left column first paragraph about GCN.", "x0": 72, "y0": 182, "x1": 300, "y1": 220, "font": 10},
+        {"text": "Right column first paragraph about GAT.", "x0": 330, "y0": 182, "x1": 540, "y1": 220, "font": 10},
+        {"text": "Table 1: accuracy of GCN vs GAT", "x0": 72, "y0": 230, "x1": 300, "y1": 244, "font": 9},
+        {"text": "GCN 81.5  GAT 83.0", "x0": 72, "y0": 246, "x1": 300, "y1": 260, "font": 9},
+        {"text": "h = \\sigma(\\sum A x W)", "x0": 72, "y0": 270, "x1": 300, "y1": 286, "font": 10},
+        {"text": "Page 1", "x0": 290, "y0": 775, "x1": 320, "y1": 788, "font": 8}
+      ]
+    }
+  ]
+}

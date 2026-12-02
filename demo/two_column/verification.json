@@ -1,0 +1,16 @@
+{
+  "case_id": "doc-parse-demo-001",
+  "pages_total": 2,
+  "blocks_total": 13,
+  "blocks_located": 13,
+  "columns_detected": [72.0, 330.0],
+  "tables_total": 1,
+  "formulas_total": 1,
+  "captions_total": 2,
+  "footnotes_total": 1,
+  "unreadable_total": 0,
+  "reading_order_ok": true,
+  "contract_total": 5,
+  "contract_covered": 5,
+  "fail_count": 0
+}

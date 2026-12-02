@@ -1,0 +1,10 @@
+{
+  "case_id": "doc-parse-demo-001",
+  "output_contract": {
+    "fulltext": "string",
+    "sections": "list",
+    "tables": "list",
+    "figures": "list",
+    "references": "list"
+  }
+}
